@@ -26,5 +26,5 @@ I'm a Software Engineer based in Ankara, Turkey, focused on building scalable we
 
 #### Connect
 
-- 🌐 **Live Project:** [Trapnova Arena]((https://trapnova.duckdns.org/))
+- 🌐 **Live Project:** [Trapnova Arena](https://trapnova.duckdns.org/)
 - 📫 **Email:** [berk.tekeel@gmail.com](mailto:berk.tekeel@gmail.com)
